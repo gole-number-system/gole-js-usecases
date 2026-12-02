@@ -1,0 +1,6 @@
+.acct { background: linear-gradient(135deg, #1c1c1e, #3a3a40); color: #fff; border-radius: 16px; padding: 22px; max-width: 420px; }
+.acct .bal { font-size: 44px; margin: 6px 0 14px; }
+.acct .no { font-size: 26px; letter-spacing: 0; }
+.stmt td { font-size: 18px; }
+.cr { color: var(--good); }
+.dr { color: #c92a2a; }

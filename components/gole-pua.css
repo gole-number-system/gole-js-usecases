@@ -1,0 +1,9 @@
+/* The PUA build of GoleStandard (from the npm package), registered as "GolePUA" so it can sit next to
+ * the Ligature build ("GoleStandard") on the same page. Imported by the demos that need it (18, 19).
+ * Font: Gole Number System Community Licence v1.0 — https://www.esetu.in/gole-number-system/licence */
+@font-face {
+  font-family: "GolePUA";
+  src: url("../node_modules/@esetu-solutions/gole-number-system-fonts/fonts/PUA/GoleStandard_PUA.woff2") format("woff2"),
+       url("../node_modules/@esetu-solutions/gole-number-system-fonts/fonts/PUA/GoleStandard_PUA.woff") format("woff");
+  font-display: block;
+}

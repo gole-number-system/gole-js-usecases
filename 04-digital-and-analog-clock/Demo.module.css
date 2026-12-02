@@ -1,0 +1,5 @@
+.digital { font-size: 96px; line-height: 1; text-align: center; padding: 24px 0; }
+.digital .colon { opacity: .5; }
+.stopwatch { font-size: 56px; text-align: center; }
+.dial text { font-family: "GoleStandard"; font-variant-ligatures: common-ligatures; }
+:global(body.show-decimal) .dial text { font-family: ui-monospace, monospace; }

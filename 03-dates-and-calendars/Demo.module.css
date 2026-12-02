@@ -1,0 +1,5 @@
+.cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; text-align: center; }
+.cal div { padding: 10px 0; border-radius: 8px; background: #fafaf8; font-size: 24px; }
+.cal .dow { background: none; font-size: 12px; color: var(--muted); }
+.cal .today { background: var(--accent); color: #fff; }
+.cal .blank { background: none; }

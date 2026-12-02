@@ -1,0 +1,8 @@
+.label { width: 400px; max-width: 100%; border: 3px solid #111; border-radius: 6px; padding: 16px; background: #fff; font-family: system-ui, sans-serif; }
+.label .row { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.label .k { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #555; }
+.label hr { border: 0; border-top: 2px solid #111; margin: 10px 0; }
+.label .track { font-size: 38px; line-height: 1.1; }
+.label .barcode { height: 54px; background: repeating-linear-gradient(90deg, #111 0 2px, #fff 2px 4px, #111 4px 7px, #fff 7px 8px); margin-top: 8px; }
+.compare td { font-size: 22px; }
+.probe { position: absolute; visibility: hidden; font-size: 22px; white-space: nowrap; }

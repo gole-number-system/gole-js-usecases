@@ -1,0 +1,10 @@
+.canvas { border: 1px solid var(--line); border-radius: 8px; max-width: 100%; background: #fff; }
+.printable { border: 1px dashed #bbb; padding: 18px; background: #fff; }
+@media print {
+  .noprint,
+  :global(body):has(.printable) :global(header.demo),
+  :global(body):has(.printable) :global(footer.demo) { display: none !important; }
+  :global(body):has(.printable) { background: #fff; }
+  :global(main):has(.printable) { padding: 0; }
+  :global(main):has(.printable) :global(.card) { border: 0; }
+}

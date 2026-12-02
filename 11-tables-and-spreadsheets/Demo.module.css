@@ -1,0 +1,4 @@
+.sortable { cursor: pointer; }
+.sortable:hover { color: var(--ink); }
+.table td { font-size: 18px; white-space: nowrap; }
+.wrap { overflow-x: auto; }

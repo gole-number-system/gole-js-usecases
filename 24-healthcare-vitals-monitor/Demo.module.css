@@ -1,0 +1,12 @@
+.mon { background: #05070a; color: #e9ecef; border-radius: 16px; padding: 16px; display: grid; grid-template-columns: 2fr 1fr; gap: 12px; }
+.wave { height: 70px; width: 100%; }
+.tile { border-left: 4px solid; padding: 6px 12px; }
+.tile .v { font-size: 56px; line-height: 1; }
+.tile .k { font-size: 12px; opacity: .7; text-transform: uppercase; letter-spacing: .06em; }
+.hr { color: #51cf66; border-color: #51cf66; }
+.sp { color: #4dabf7; border-color: #4dabf7; }
+.bp { color: #ff8787; border-color: #ff8787; }
+.rr { color: #ffd43b; border-color: #ffd43b; }
+.tp { color: #e599f7; border-color: #e599f7; }
+.alarm { animation: blink 1s steps(2) infinite; }
+@keyframes blink { 50% { opacity: .3; } }

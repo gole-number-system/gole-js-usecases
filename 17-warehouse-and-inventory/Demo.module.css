@@ -1,0 +1,7 @@
+.bin { border: 3px solid #111; border-radius: 6px; padding: 10px 14px; background: #fff; display: inline-block; min-width: 260px; }
+.bin .loc { font-size: 46px; line-height: 1.1; }
+.shelf { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+.shelf div { border: 1px solid var(--line); border-radius: 6px; padding: 6px; font-size: 18px; text-align: center; background: #fafaf8; }
+.shelf div.pick { background: var(--accent); color: #fff; border-color: var(--accent); }
+.inv td { font-size: 18px; }
+.low { color: #c92a2a; font-weight: 600; }

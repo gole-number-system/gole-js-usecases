@@ -1,0 +1,9 @@
+.dash { background: #0f1115; color: #e9ecef; border-radius: 20px; padding: 20px; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.dash svg text { fill: #e9ecef; }
+.dash svg .g { font-family: "GoleStandard"; font-variant-ligatures: common-ligatures; }
+:global(body.show-decimal) .dash svg .g { font-family: ui-monospace, monospace; }
+.odo { display: inline-flex; gap: 3px; }
+.odo span.cell { background: #000; border: 1px solid #333; border-radius: 4px; padding: 4px 6px; font-size: 30px; min-width: 1.4em; text-align: center; }
+.odo span.tenth { background: #c92a2a; }
+.panel { text-align: center; }
+.panel .k { color: #868e96; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }

@@ -1,0 +1,12 @@
+.tick { background: #111; color: #fff; overflow: hidden; white-space: nowrap; padding: 10px 0; border-radius: 10px; }
+.tick .track { display: inline-block; animation: scroll 40s linear infinite; font-size: 20px; }
+.tick .item { margin: 0 24px; }
+@keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.up { color: #2b8a3e; }
+.down { color: #c92a2a; }
+.tick .up { color: #69db7c; }
+.tick .down { color: #ff8787; }
+.q td { font-size: 20px; }
+.flash { animation: flash .6s; }
+@keyframes flash { from { background: #fff3bf; } to { background: transparent; } }
+.idx .v { font-size: 34px; }

@@ -1,0 +1,4 @@
+.chart .g { font-family: "GoleStandard", system-ui; font-variant-ligatures: common-ligatures; }
+:global(body.show-decimal) .chart .g { font-family: ui-monospace, monospace; }
+.chart text { font-size: 13px; fill: #444; }
+.kpi .v { font-size: 44px; line-height: 1.1; }

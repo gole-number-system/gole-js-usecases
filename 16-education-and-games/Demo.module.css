@@ -1,0 +1,9 @@
+.tabs button.on { background: var(--ink); color: #fff; }
+.board { display: grid; grid-template-columns: repeat(4, 76px); gap: 8px; background: #bbada0; padding: 8px; border-radius: 10px; width: max-content; touch-action: none; }
+.tile { width: 76px; height: 76px; border-radius: 6px; display: grid; place-items: center; font-size: 24px; background: #cdc1b4; color: #776e65; }
+.mem { display: grid; grid-template-columns: repeat(4, 90px); gap: 8px; }
+.mem button { height: 90px; font-size: 30px; border-radius: 10px; }
+.mem button.hiddenFace { background: var(--ink); color: var(--ink); }
+.mem button.done { background: #d3f9d8; border-color: #8ce99a; }
+.quiz .opt { font-size: 30px; min-width: 90px; margin: 4px; }
+.pane { display: none; } .pane.on { display: block; }

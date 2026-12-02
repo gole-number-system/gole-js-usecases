@@ -1,0 +1,11 @@
+.calc { max-width: 360px; margin: auto; }
+.screen { background: #1c1c1e; color: #fff; border-radius: 12px; padding: 16px; text-align: right; min-height: 120px; }
+.screen .expr { color: #aaa; font-size: 18px; min-height: 26px; word-break: break-all; }
+.screen .val { font-size: 48px; word-break: break-all; }
+.keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 12px; }
+.keys button { font-size: 22px; padding: 14px 0; }
+.keys .op { background: var(--accent-soft); }
+.keys .eq { background: var(--accent); color: #fff; border-color: var(--accent); }
+.col { font-family: ui-monospace, monospace; }
+.add td { text-align: center; font-size: 26px; padding: 4px 10px; }
+.add .carry { font-size: 13px; color: var(--accent); }
