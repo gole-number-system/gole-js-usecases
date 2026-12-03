@@ -5,7 +5,7 @@ import DemoShell from "@/components/DemoShell";
 import s from "./Demo.module.css";
 import "@/components/gole-pua.css";
 import { goleLabel, goleSegments } from "@gole-number-system/gole-core";
-import { Gole } from "@gole-number-system/react-gole";
+import { Gole } from "@/components/Gole";
 
 /** Wait for the PUA build ("GolePUA", see components/gole-pua.css) before drawing on the canvas. */
 let puaFont: Promise<unknown> | null = null;

@@ -20,7 +20,7 @@ export default function DemoShell({ title, subtitle, children }: Props) {
           <h1>{title}</h1>
           {subtitle ? <p>{subtitle}</p> : null}
         </div>
-        <div>
+        <div className="switch-float">
           <label className="switch">
             <input type="checkbox" role="switch" checked={showDecimal} onChange={(e) => setShowDecimal(e.target.checked)} />
             <span className="switch-track" aria-hidden="true"><span className="switch-thumb" /></span>

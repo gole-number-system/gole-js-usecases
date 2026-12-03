@@ -15,6 +15,9 @@ demo `Demo.tsx` (+ `Demo.module.css`). Some also have Python, C or framework cod
   packages are published: add them to package.json, delete the two `paths` entries and `transpilePackages`.
 - `<Gole>` accepts only `decimals`, `minPairs`, `build` (+ `label`). Never spread a `GoleOptions` object onto it: `decimalSeparator` /
   `grouping` would be silently ignored and leak to the DOM. Use `components/GoleValue.tsx` (`<GoleValue value={v} {...opts} />`).
+- Demos import `Gole`, `GoleText`, `GoleSymbol` from `@/components/Gole` (thin react-gole wrappers). With the "Show decimal digits"
+  switch on they render the plain decimal value (`goleLabel`), not the padded digits. Hand-built Gole output (SVG helpers in
+  10/12, the custom elements in 23) must check `useFrame().showDecimal` the same way.
 - react-gole's source has no `"use client"`, so use it only from client components (all demos and `app/page.tsx` are client).
 - gole-core lacks `savings`; it lives in `lib/demo.ts` with `savingsText`. gole-core's `goleHTML` wraps each number in its own span.
 

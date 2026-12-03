@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import { savingsText } from "@/lib/demo";
 import s from "./Demo.module.css";
-import { Gole } from "@gole-number-system/react-gole";
+import { Gole } from "@/components/Gole";
 
 const EVENTS = [
   ["27/11/2026 08:14", "Pune 411045", "Picked up", "40211987345"],

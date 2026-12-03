@@ -4,7 +4,7 @@ import { useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import { savingsText } from "@/lib/demo";
 import { GOLE_PUA_BASE, GOLE_PUA_END, fromGole, goleLabel, golePairs, goleSegments, parseDecimal, toGole, toGolePUA } from "@gole-number-system/gole-core";
-import { Gole, GoleSymbol } from "@gole-number-system/react-gole";
+import { Gole, GoleSymbol } from "@/components/Gole";
 
 const TRIES = ["7", "123", "2026", "1,00,000", "12.5", "-0.375", "384400000", "20/11/2026 9:05"];
 const DIGITS = [...Array(10).keys()];

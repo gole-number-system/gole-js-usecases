@@ -5,7 +5,7 @@ import DemoShell from "@/components/DemoShell";
 import { savingsText } from "@/lib/demo";
 import s from "./Demo.module.css";
 import { golePairs } from "@gole-number-system/gole-core";
-import { Gole } from "@gole-number-system/react-gole";
+import { Gole } from "@/components/Gole";
 
 // ---------------- calculator (BigInt-free, uses JS numbers; display rounds to 10 dp) ----------------
 const KEYS = ["C", "±", "%", "÷", "7", "8", "9", "×", "4", "5", "6", "−", "1", "2", "3", "+", "0", "00", ".", "="];

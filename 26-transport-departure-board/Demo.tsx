@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import s from "./Demo.module.css";
-import { Gole } from "@gole-number-system/react-gole";
+import { Gole } from "@/components/Gole";
 
 /** [time, train, to, platform, coach positions, delay min] */
 const RAIL: [string, string, string, string, string, number][] = [

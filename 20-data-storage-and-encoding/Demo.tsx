@@ -4,7 +4,7 @@ import { useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import s from "./Demo.module.css";
 import { golePairs, toGolePUA } from "@gole-number-system/gole-core";
-import { Gole } from "@gole-number-system/react-gole";
+import { Gole } from "@/components/Gole";
 
 type Row = [label: string, bytes: number, note: string];
 

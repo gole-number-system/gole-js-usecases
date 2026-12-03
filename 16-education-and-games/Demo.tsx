@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import s from "./Demo.module.css";
-import { Gole, GoleSymbol } from "@gole-number-system/react-gole";
+import { Gole, GoleSymbol } from "@/components/Gole";
 
 type Pane = "g2048" | "smriti" | "quiz" | "learn";
 const TABS: [Pane, string][] = [["g2048", "Gole 2048"], ["smriti", "Smriti memory match"], ["quiz", "Symbol quiz"], ["learn", "How symbols are built"]];

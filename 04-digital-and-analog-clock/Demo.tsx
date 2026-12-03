@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import s from "./Demo.module.css";
-import { Gole } from "@gole-number-system/react-gole";
+import { Gole } from "@/components/Gole";
 
 const pad = (n: number) => String(n).padStart(2, "0");
 const HOURS = Array.from({ length: 12 }, (_, i) => i + 1);

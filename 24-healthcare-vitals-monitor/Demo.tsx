@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import s from "./Demo.module.css";
-import { Gole } from "@gole-number-system/react-gole";
+import { Gole } from "@/components/Gole";
 
 type Vitals = { hr: number; sp: number; sys: number; dia: number; rr: number; tp: number };
 const START: Vitals = { hr: 78, sp: 97, sys: 122, dia: 78, rr: 16, tp: 36.8 };

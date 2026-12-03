@@ -2,7 +2,7 @@
 
 import DemoShell from "@/components/DemoShell";
 import s from "./Demo.module.css";
-import { Gole } from "@gole-number-system/react-gole";
+import { Gole } from "@/components/Gole";
 
 const PICKS = new Set(["12-03", "05-01", "18-04", "21-02"]);
 const RACKS = [2, 5, 9, 12, 18, 21];

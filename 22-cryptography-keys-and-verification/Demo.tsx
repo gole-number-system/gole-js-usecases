@@ -4,7 +4,7 @@ import { Fragment, useEffect, useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import s from "./Demo.module.css";
 import { goleCount } from "@gole-number-system/gole-core";
-import { Gole } from "@gole-number-system/react-gole";
+import { Gole } from "@/components/Gole";
 
 const rand = (n: number) => crypto.getRandomValues(new Uint8Array(n));
 const toHex = (bytes: Uint8Array) => [...bytes].map((b) => b.toString(16).padStart(2, "0")).join("");

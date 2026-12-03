@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import s from "./Demo.module.css";
-import { Gole, GoleText } from "@gole-number-system/react-gole";
+import { Gole, GoleText } from "@/components/Gole";
 
 type Ball = number | "W";
 /** [name, runs, balls, 4s, 6s] */

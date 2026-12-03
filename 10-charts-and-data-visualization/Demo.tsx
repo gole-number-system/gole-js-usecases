@@ -2,13 +2,16 @@
 
 import { Fragment, useState } from "react";
 import DemoShell from "@/components/DemoShell";
+import { useFrame } from "@/components/AppFrame";
 import { savingsText } from "@/lib/demo";
 import s from "./Demo.module.css";
-import { goleSegments, type GoleOptions, type GoleValue } from "@gole-number-system/gole-core";
-import { Gole } from "@gole-number-system/react-gole";
+import { goleLabel, goleSegments, type GoleOptions, type GoleValue } from "@gole-number-system/gole-core";
+import { Gole } from "@/components/Gole";
 
 /** In SVG, use <tspan class="g"> for digits and plain text for everything else. */
 function SvgText({ v, o }: { v: GoleValue; o?: GoleOptions }) {
+  const { showDecimal } = useFrame();
+  if (showDecimal) return <>{goleLabel(String(v), o)}</>; // switch on: plain decimal, no padding
   return (
     <>
       {goleSegments(String(v), o).map((seg, i) =>

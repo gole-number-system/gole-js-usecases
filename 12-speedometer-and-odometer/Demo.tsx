@@ -2,12 +2,15 @@
 
 import { Fragment, useEffect, useRef, useState } from "react";
 import DemoShell from "@/components/DemoShell";
+import { useFrame } from "@/components/AppFrame";
 import s from "./Demo.module.css";
-import { golePairs, goleSegments, type GoleValue } from "@gole-number-system/gole-core";
-import { Gole } from "@gole-number-system/react-gole";
+import { goleLabel, golePairs, goleSegments, type GoleValue } from "@gole-number-system/gole-core";
+import { Gole } from "@/components/Gole";
 
 /** SVG text with only the digits in a Gole <tspan>. */
 function SvgGole({ value }: { value: GoleValue }) {
+  const { showDecimal } = useFrame();
+  if (showDecimal) return <>{goleLabel(String(value))}</>; // switch on: plain decimal, no padding
   return (
     <>
       {goleSegments(String(value)).map((seg, i) =>
@@ -61,6 +64,7 @@ const clamp = (v: number) => Math.max(0, Math.min(100, v));
 const hhmm = (d: Date) => String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0");
 
 export default function Demo() {
+  const { showDecimal } = useFrame();
   const [thr, setThr] = useState(35);
   const thrRef = useRef(thr);
   useEffect(() => { thrRef.current = thr; }, [thr]);
@@ -110,7 +114,7 @@ export default function Demo() {
               {golePairs(whole).map((p, i) => (
                 <span key={i} className={s.cell}><span className="gole">{p}</span></span>
               ))}
-              <span className={`${s.cell} ${s.tenth}`}><span className="gole">{tenth}0</span></span>
+              <span className={`${s.cell} ${s.tenth}`}><span className="gole">{showDecimal ? tenth : `${tenth}0`}</span></span>
             </div>
           </div>
           <div><div className={s.k}>Trip A (km)</div><div style={{ fontSize: 32 }}><Gole value={trip.toFixed(1)} /></div></div>

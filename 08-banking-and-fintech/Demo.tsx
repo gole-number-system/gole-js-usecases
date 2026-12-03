@@ -3,7 +3,7 @@
 import { useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import s from "./Demo.module.css";
-import { Gole } from "@gole-number-system/react-gole";
+import { Gole } from "@/components/Gole";
 
 /** "₹" stays in the page font; only the digits are Gole. */
 function Inr({ v }: { v: number }) {

@@ -1,6 +1,7 @@
 "use client";
 
-import { Gole, GoleProvider, type GoleProps } from "@gole-number-system/react-gole";
+import { GoleProvider, type GoleProps } from "@gole-number-system/react-gole";
+import { Gole } from "@/components/Gole";
 import type { GoleOptions } from "@gole-number-system/gole-core";
 
 type Props = GoleProps & Pick<GoleOptions, "decimalSeparator" | "grouping">;

@@ -3,21 +3,23 @@
 import { useEffect, useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import { goleHTML, goleLabel, goleSegments, type GoleOptions, type GoleValue } from "@gole-number-system/gole-core";
-import { Gole } from "@gole-number-system/react-gole";
+import { Gole } from "@/components/Gole";
+import { useFrame } from "@/components/AppFrame";
 
 type CustomProps = React.DetailedHTMLProps<React.HTMLAttributes<HTMLElement>, HTMLElement>;
 declare module "react" {
   // eslint-disable-next-line @typescript-eslint/no-namespace
   namespace JSX {
     interface IntrinsicElements {
-      "gole-number": CustomProps & { value?: string; decimals?: string; "min-pairs"?: string };
-      "gole-text": CustomProps & { grouping?: string };
+      "gole-number": CustomProps & { value?: string; decimals?: string; "min-pairs"?: string; decimal?: string };
+      "gole-text": CustomProps & { grouping?: string; decimal?: string };
     }
   }
 }
 
-/** Same markup as goleHTML(), built with DOM calls instead of innerHTML. */
+/** Same markup as goleHTML(), built with DOM calls instead of innerHTML. With `decimal`, the plain decimal value instead. */
 function renderGoleInto(el: HTMLElement, value: GoleValue, options: GoleOptions): void {
+  if (el.hasAttribute("decimal")) { el.replaceChildren(goleLabel(value, options)); return; }
   const wrap = document.createElement("span");
   wrap.className = "gole-number";
   wrap.setAttribute("role", "img");
@@ -35,7 +37,7 @@ function renderGoleInto(el: HTMLElement, value: GoleValue, options: GoleOptions)
 function defineElements(): void {
   if (customElements.get("gole-number")) return;
   class GoleNumber extends HTMLElement {
-    static observedAttributes = ["value", "decimals", "min-pairs"];
+    static observedAttributes = ["value", "decimals", "min-pairs", "decimal"];
     connectedCallback() { this.render(); }
     attributeChangedCallback() { this.render(); }
     render() {
@@ -46,8 +48,11 @@ function defineElements(): void {
     }
   }
   class GoleTextEl extends HTMLElement {
+    static observedAttributes = ["decimal", "grouping"];
     source?: string;
-    connectedCallback() {
+    connectedCallback() { this.render(); }
+    attributeChangedCallback() { if (this.isConnected) this.render(); }
+    render() {
       this.source ??= this.textContent ?? "";
       const o: GoleOptions = {};
       const grouping = this.getAttribute("grouping");
@@ -73,6 +78,8 @@ const SNIPPETS: [string, React.ReactNode][] = [
 
 export default function Demo() {
   const [live, setLive] = useState(0);
+  const { showDecimal } = useFrame();
+  const dec = showDecimal ? "" : undefined; // the elements show plain decimals while the switch is on
   useEffect(defineElements, []);
 
   return (
@@ -80,10 +87,10 @@ export default function Demo() {
       subtitle="A minimal <gole-number> / <gole-text> custom element built on @gole-number-system/gole-core, plus snippets for every official package.">
       <section className="card">
         <h2>Custom elements (works in any framework)</h2>
-        <p style={{ fontSize: 22 }}>Total: <gole-number value="12747.2" decimals="2"></gole-number></p>
-        <p style={{ fontSize: 22 }}><gole-text>Invoice 5055-002347 · 20/11/2026 · 12:05</gole-text></p>
-        <p style={{ fontSize: 22 }}><gole-text grouping=",">Total 1,234.5 kg</gole-text></p>
-        <p style={{ fontSize: 22 }}>Live: <gole-number value={String(live)}></gole-number> <button onClick={() => setLive((n) => n + 37)}>+ 37</button></p>
+        <p style={{ fontSize: 22 }}>Total: <gole-number decimal={dec} value="12747.2" decimals="2"></gole-number></p>
+        <p style={{ fontSize: 22 }}><gole-text decimal={dec}>Invoice 5055-002347 · 20/11/2026 · 12:05</gole-text></p>
+        <p style={{ fontSize: 22 }}><gole-text decimal={dec} grouping=",">Total 1,234.5 kg</gole-text></p>
+        <p style={{ fontSize: 22 }}>Live: <gole-number decimal={dec} value={String(live)}></gole-number> <button onClick={() => setLive((n) => n + 37)}>+ 37</button></p>
       </section>
 
       <section className="card">

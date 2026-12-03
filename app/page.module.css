@@ -1,7 +1,7 @@
 .intro { margin: 0; font-size: 16px; line-height: 1.65; max-width: 860px; }
-.byline { margin: 12px 0 0; font-size: 14px; color: var(--muted); }
-.byline a { color: var(--brand); font-weight: 600; text-decoration: none; }
-.byline a:hover { text-decoration: underline; }
+.fontNote { margin: 12px 0 0; font-size: 14px; color: var(--muted); }
+.fontNote a { color: var(--brand); font-weight: 600; text-decoration: none; word-break: break-word; }
+.fontNote a:hover { text-decoration: underline; }
 .hero { text-align: center; padding: 30px 10px 10px; }
 .hero :global(.huge) { font-size: 72px; }
 .cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }

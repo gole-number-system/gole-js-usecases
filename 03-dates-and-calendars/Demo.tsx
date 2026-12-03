@@ -6,7 +6,7 @@ import GoleValue from "@/components/GoleValue";
 
 import s from "./Demo.module.css";
 import { type GoleOptions } from "@gole-number-system/gole-core";
-import { Gole } from "@gole-number-system/react-gole";
+import { Gole } from "@/components/Gole";
 import { savings, savingsText } from "@/lib/demo";
 
 const pad = (n: number) => String(n).padStart(2, "0");

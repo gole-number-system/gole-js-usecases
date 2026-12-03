@@ -4,7 +4,7 @@ import { useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import s from "./Demo.module.css";
 import { goleLabel } from "@gole-number-system/gole-core";
-import { Gole } from "@gole-number-system/react-gole";
+import { Gole } from "@/components/Gole";
 import { savings } from "@/lib/demo";
 
 const IDS: [string, string][] = [

@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import s from "./Demo.module.css";
-import { Gole } from "@gole-number-system/react-gole";
+import { Gole } from "@/components/Gole";
 import { savings } from "@/lib/demo";
 
 type Stock = { s: string; p: number; open: number; cap: number; hi: number; lo: number; vol: number };

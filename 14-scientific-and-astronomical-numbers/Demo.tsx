@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import DemoShell from "@/components/DemoShell";
 
 import s from "./Demo.module.css";
-import { Gole } from "@gole-number-system/react-gole";
+import { Gole } from "@/components/Gole";
 import { savings, savingsText } from "@/lib/demo";
 
 const CONSTS: [string, string][] = [

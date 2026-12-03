@@ -5,7 +5,7 @@ import DemoShell from "@/components/DemoShell";
 import { savingsText } from "@/lib/demo";
 import s from "./Demo.module.css";
 import { goleCount } from "@gole-number-system/gole-core";
-import { Gole } from "@gole-number-system/react-gole";
+import { Gole } from "@/components/Gole";
 
 const ID = "4407021996";
 const START = { temp: 25.37, hum: 61.2, kwh: 18452.75, water: 1203.448, aqi: 87, batt: 93 };

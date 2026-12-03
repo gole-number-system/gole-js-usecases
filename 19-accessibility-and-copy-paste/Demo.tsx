@@ -5,7 +5,7 @@ import DemoShell from "@/components/DemoShell";
 import s from "./Demo.module.css";
 import "@/components/gole-pua.css";
 import { fromGolePUA, toGole, toGolePUA } from "@gole-number-system/gole-core";
-import { Gole } from "@gole-number-system/react-gole";
+import { Gole } from "@/components/Gole";
 
 
 const V = "Order 4521, ₹1234.50";

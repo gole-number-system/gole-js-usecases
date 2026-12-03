@@ -6,7 +6,7 @@ import { ICONS } from "@/components/icons";
 import { PAGES } from "@/lib/pages";
 import s from "./page.module.css";
 import { goleLabel } from "@gole-number-system/gole-core";
-import { Gole } from "@gole-number-system/react-gole";
+import { Gole } from "@/components/Gole";
 
 /** Overview cards. Touch screens have no hover: first tap slides a card open, second tap opens it. */
 export default function Cards() {
