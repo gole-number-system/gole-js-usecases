@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import DemoShell from "@/components/DemoShell";
-import { repoFile } from "@/lib/pages";
 import { goleHTML, goleLabel, goleSegments, type GoleOptions, type GoleValue } from "@gole-number-system/gole-core";
 import { Gole } from "@gole-number-system/react-gole";
 
@@ -77,7 +76,7 @@ export default function Demo() {
   useEffect(defineElements, []);
 
   return (
-    <DemoShell title="23 · Framework integrations" readme={repoFile("23-framework-integrations/README.md")}
+    <DemoShell title="23 · Framework integrations"
       subtitle="A minimal <gole-number> / <gole-text> custom element built on @gole-number-system/gole-core, plus snippets for every official package.">
       <section className="card">
         <h2>Custom elements (works in any framework)</h2>

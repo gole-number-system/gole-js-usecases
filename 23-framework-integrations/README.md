@@ -47,4 +47,4 @@ Run it from the repo root with `npm install && npm run dev`, then open http://lo
 2. Apply the font to digits only — every official component does this for you.
 3. Pass long numbers as strings / BigInt.
 4. Keep the accessible label as the formatted decimal (components do this automatically).
-5. Attribute: *Gole Number System™ by eSetu Solutions Pvt. Ltd. – https://esetu.in*.
+5. Attribute: *Gole Number System™ by eSetu Solutions Pvt. Ltd. – https://www.esetu.in*.

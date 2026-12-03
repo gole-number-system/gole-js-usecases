@@ -50,7 +50,7 @@ export default function Sidebar() {
         })}
       </nav>
       <div className="foot">
-        <a href={REPO_URL}>Source</a> · <a href="https://www.esetu.in">esetu.in</a> ·{" "}
+        <a href={REPO_URL}>Source</a> · <a href="https://www.esetu.in">www.esetu.in</a> ·{" "}
         <a href="https://www.esetu.in/gole-number-system/licence">Licence</a>
       </div>
     </aside>

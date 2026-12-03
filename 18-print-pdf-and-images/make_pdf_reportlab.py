@@ -75,7 +75,7 @@ def main():
     c.drawString(250, y, "Total")
     draw_mixed(c, 310, y, f"Rs {total:.2f}", 20)
     c.setFont("Helvetica", 7)
-    c.drawString(40, 30, "Gole Number System(TM) by eSetu Solutions Pvt. Ltd. - https://esetu.in")
+    c.drawString(40, 30, "Gole Number System(TM) by eSetu Solutions Pvt. Ltd. - https://www.esetu.in")
     c.save()
     print("wrote", out)
 

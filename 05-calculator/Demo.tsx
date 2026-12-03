@@ -3,7 +3,6 @@
 import { useEffect, useReducer, useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import { savingsText } from "@/lib/demo";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { golePairs } from "@gole-number-system/gole-core";
 import { Gole } from "@gole-number-system/react-gole";
@@ -80,7 +79,7 @@ export default function Demo() {
   const got = out.map((n, i) => (i ? p2(n) : String(n))).join("");
 
   return (
-    <DemoShell title="05 · Gole Calculator" readme={repoFile("05-calculator/README.md")}
+    <DemoShell title="05 · Gole Calculator"
       subtitle="Type in decimal, read the result in Gole. Plus base-100 column arithmetic with carries.">
       <section className="grid">
         <div className={`card ${s.calc}`}>

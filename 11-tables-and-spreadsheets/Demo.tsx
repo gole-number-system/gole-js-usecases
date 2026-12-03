@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import DemoShell from "@/components/DemoShell";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { Gole } from "@gole-number-system/react-gole";
 import { savings } from "@/lib/demo";
@@ -51,7 +50,7 @@ export default function Demo() {
   const sortBy = (k: Key) => setSort((p) => ({ key: k, dir: p.key === k ? -p.dir : 1 }));
 
   return (
-    <DemoShell title="11 · Data tables and spreadsheets" readme={repoFile("11-tables-and-spreadsheets/README.md")}
+    <DemoShell title="11 · Data tables and spreadsheets"
       subtitle="Sort, filter and total a numeric table rendered in Gole; sorting uses the real values.">
       <section className="card">
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap", alignItems: "center" }}>

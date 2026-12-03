@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState } from "react";
 import DemoShell from "@/components/DemoShell";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { Gole } from "@gole-number-system/react-gole";
 
@@ -54,7 +53,7 @@ export default function Demo() {
   const hr = now ? (now.getHours() % 12) + min / 60 : 0;
 
   return (
-    <DemoShell title="04 · Gole Clock (digital, analog, world time, stopwatch)" readme={repoFile("04-digital-and-analog-clock/README.md")}
+    <DemoShell title="04 · Gole Clock (digital, analog, world time, stopwatch)"
       subtitle="Every clock field (00–59, 00–23) is exactly one Gole symbol: HH:MM:SS is 3 symbols.">
       <section className="card">
         <h2>Digital clock</h2>

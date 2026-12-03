@@ -54,5 +54,3 @@ export const bySlug = (slug: string) => PAGES.find((p) => p.slug === slug);
 export const byNum = (n: string) => PAGES.find((p) => p.n === n)!;
 
 export const REPO_URL = "https://github.com/gole-number-system/gole-js-usecases";
-/** Link to a file in the GitHub repository, e.g. repoFile("05-calculator/README.md"). */
-export const repoFile = (path: string) => `${REPO_URL}/blob/main/${path}`;

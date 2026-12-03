@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import DemoShell from "@/components/DemoShell";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { Gole } from "@gole-number-system/react-gole";
 import { savings } from "@/lib/demo";
@@ -56,7 +55,7 @@ export default function Demo() {
   const mid = stocks[0].p;
 
   return (
-    <DemoShell title="09 · Stock market dashboard" readme={repoFile("09-stock-market-dashboard/README.md")}
+    <DemoShell title="09 · Stock market dashboard"
       subtitle="Live-updating quotes, indices, volumes and market caps; simulated data.">
       <div className={s.tick}>
         <div className={s.track}>

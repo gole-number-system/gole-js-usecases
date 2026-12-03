@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState } from "react";
 import DemoShell from "@/components/DemoShell";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import "@/components/gole-pua.css";
 import { fromGolePUA, toGole, toGolePUA } from "@gole-number-system/gole-core";
@@ -32,7 +31,7 @@ export default function Demo() {
   };
 
   return (
-    <DemoShell title="19 · Accessibility, copy-paste and search" readme={repoFile("19-accessibility-and-copy-paste/README.md")}
+    <DemoShell title="19 · Accessibility, copy-paste and search"
       subtitle="Gole changes how numbers look, not what they are. Keep them readable by assistive tech, copyable and searchable.">
       <section className="grid">
         <div className="card"><h2>Ligature build (recommended)</h2>
@@ -64,7 +63,7 @@ export default function Demo() {
         <ul>
           <li>Hover / long-press tooltip with the decimal: <span style={{ fontSize: 24 }}><span title="18,452.75 kWh" data-tip className={s.tip}><Gole value="18452.75" /> kWh</span></span></li>
           <li>Copy-decimal button: <span style={{ fontSize: 24 }}><Gole value={ACCOUNT} /></span> <button onClick={copy}>Copy number</button> <span className="small saving">{copied}</span></li>
-          <li>User preference: the header toggle <b>Show decimal digits</b> on every demo page switches all numbers back to decimal (CSS only).</li>
+          <li>User preference: the header switch <b>Show decimal digits</b> on every demo page switches all numbers back to decimal (CSS only).</li>
           <li>Respect zoom: Gole symbols scale with font-size like any text — never render them as fixed-size images in HTML.</li>
         </ul>
       </section>

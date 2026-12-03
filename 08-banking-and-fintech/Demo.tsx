@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import DemoShell from "@/components/DemoShell";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { Gole } from "@gole-number-system/react-gole";
 
@@ -51,7 +50,7 @@ export default function Demo() {
   const emi = emiSchedule(+P, +R, +Y);
 
   return (
-    <DemoShell title="08 · Banking and fintech" readme={repoFile("08-banking-and-fintech/README.md")}
+    <DemoShell title="08 · Banking and fintech"
       subtitle="Account numbers, balances, UPI references, statements and EMI tables.">
       <section className="grid">
         <div className="card">

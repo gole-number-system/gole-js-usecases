@@ -21,10 +21,10 @@ demo `Demo.tsx` (+ `Demo.module.css`). Some also have Python, C or framework cod
 ## Layout
 - `app/layout.tsx`: root layout; wraps pages in `components/AppFrame.tsx` (sidebar + "Show decimal digits" state, applied as body
   classes `show-decimal` / `menu-open`). `app/globals.css` = shared styles.
-- `app/page.tsx` + `app/Cards.tsx`: overview. Flip cards: icon on the front; on hover, the title, a Gole sample and its decimal value.
+- `app/page.tsx` + `app/Cards.tsx`: overview. Slide cards: icon on the front; on hover a brand-purple (`--brand`, #50187b) panel slides up with the title, a Gole sample and its decimal value.
 - `app/[slug]/page.tsx`: one static route per example; `app/[slug]/demos.ts` maps slug → `@/<slug>/Demo`.
-- `lib/pages.ts`: **single source of truth for the page list** (`PAGES` with title + card sample, `GROUPS`, `repoFile()`).
-- `components/DemoShell.tsx`: header/switch/footer wrapper for every demo.
+- `lib/pages.ts`: **single source of truth for the page list** (`PAGES` with title + card sample, `GROUPS`).
+- `components/DemoShell.tsx`: header (title + "Show decimal digits" switch only; no links) and footer for every demo.
 - `shared/gole.py`: Python conversion (snake_case, same rules). `shared/fonts.py` finds the TTFs (checks `node_modules/` too).
 - `tests/`: official vectors (`gole_vectors.json`); `test_gole_core.ts` (via tsx) and `test_gole_py.py`. `npm test` runs everything.
 - `23-framework-integrations/snippets/` is reference code for other frameworks; it is excluded from `tsconfig.json`.
@@ -42,7 +42,7 @@ demo `Demo.tsx` (+ `Demo.module.css`). Some also have Python, C or framework cod
 
 ## Adding or changing an example
 - Copy an existing folder. `Demo.tsx` is a `"use client"` component wrapped in
-  `<DemoShell title="NN · Title" subtitle="…" readme={repoFile("<slug>/README.md")}>`. Page styles go in `Demo.module.css`.
+  `<DemoShell title="NN · Title" subtitle="…">`. Page styles go in `Demo.module.css`.
 - Render numbers with react-gole `<Gole value>` (mixed text with options: `<GoleText decimalSeparator={false}>…</GoleText>`), not `innerHTML`. Time, `Math.random`, `crypto`, `window` → set in `useEffect`, so the static
   prerender and hydration match. Timers/listeners need cleanup. Round SVG coordinates from `Math.sin`/`cos` (Node and browsers
   differ in the last digit → hydration mismatch).
@@ -65,7 +65,7 @@ demo `Demo.tsx` (+ `Demo.module.css`). Some also have Python, C or framework cod
 Example code is MIT. The GoleStandard font, the glyph artwork (including `13-…/gole_glyphs_16.h` and the sample PNG/PDF files) and
 the Gole Number System itself are under the Gole Number System Community Licence v1.0
 (https://www.esetu.in/gole-number-system/licence). Every page and output keeps the credit line:
-"Gole Number System™ by eSetu Solutions Pvt. Ltd. – https://esetu.in".
+"Gole Number System™ by eSetu Solutions Pvt. Ltd. – https://www.esetu.in".
 
 ## Status
 Not a git repository (the .git folder was deleted on 2 Dec 2026). Intended remote: github.com/gole-number-system/gole-js-usecases.

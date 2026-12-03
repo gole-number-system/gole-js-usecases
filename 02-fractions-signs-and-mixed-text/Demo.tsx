@@ -3,7 +3,6 @@
 import { useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import GoleValue from "@/components/GoleValue";
-import { repoFile } from "@/lib/pages";
 import { golePairs, goleSegments, toGole, type GoleOptions } from "@gole-number-system/gole-core";
 import { savings } from "@/lib/demo";
 
@@ -26,7 +25,7 @@ export default function Demo() {
   const segs = goleSegments(t, o);
 
   return (
-    <DemoShell title="02 · Fractions, signs and mixed text" readme={repoFile("02-fractions-signs-and-mixed-text/README.md")}
+    <DemoShell title="02 · Fractions, signs and mixed text"
       subtitle="Whole part pads left, fraction pads right, everything that is not a digit stays in the page font.">
       <section className="card">
         <h2>Rule table</h2>

@@ -46,7 +46,7 @@ for bar, value in zip(bars, parcels):
             ha="center", va="bottom", fontproperties=gole_font, fontsize=12)
 
 ax.spines[["top", "right"]].set_visible(False)
-fig.text(0.99, 0.01, "Gole Number System™ by eSetu Solutions Pvt. Ltd. – https://esetu.in", ha="right", fontsize=7, color="#888")
+fig.text(0.99, 0.01, "Gole Number System™ by eSetu Solutions Pvt. Ltd. – https://www.esetu.in", ha="right", fontsize=7, color="#888")
 out = pathlib.Path(__file__).with_name("parcels_gole.png")
 fig.tight_layout()
 fig.savefig(out)

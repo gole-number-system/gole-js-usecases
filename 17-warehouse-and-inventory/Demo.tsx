@@ -1,7 +1,6 @@
 "use client";
 
 import DemoShell from "@/components/DemoShell";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { Gole } from "@gole-number-system/react-gole";
 
@@ -27,7 +26,7 @@ function NameText({ name }: { name: string }) {
 
 export default function Demo() {
   return (
-    <DemoShell title="17 · Warehouse and inventory" readme={repoFile("17-warehouse-and-inventory/README.md")}
+    <DemoShell title="17 · Warehouse and inventory"
       subtitle="Bin locations, SKUs, batch numbers, stock levels and pick lists.">
       <section className="grid">
         <div className="card"><h2>Bin label (aisle-rack-shelf-bin)</h2>

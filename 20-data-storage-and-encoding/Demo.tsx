@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import DemoShell from "@/components/DemoShell";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { golePairs, toGolePUA } from "@gole-number-system/gole-core";
 import { Gole } from "@gole-number-system/react-gole";
@@ -32,7 +31,7 @@ export default function Demo() {
   const hex = golePairs(v).map((p) => (+p).toString(16).padStart(2, "0")).join(" ");
 
   return (
-    <DemoShell title="20 · Data storage and encoding" readme={repoFile("20-data-storage-and-encoding/README.md")}
+    <DemoShell title="20 · Data storage and encoding"
       subtitle="How many bytes does a number take in each representation? Display vs. storage, measured live.">
       <section className="card">
         <input id="v" type="text" aria-label="Number" value={input} onChange={(e) => setInput(e.target.value)} style={{ width: "100%", fontSize: 20 }} />

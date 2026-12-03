@@ -12,8 +12,20 @@ const HERO = "1863486135148634156";
 
 export default function Overview() {
   return (
-    <DemoShell title="Gole Number System — use-case examples"
+    <DemoShell title="Overview"
       subtitle={`${PAGES.length} runnable demos. Base 100: every symbol is a pair of decimal digits.`}>
+      <section className="card">
+        <p className={s.intro}>
+          The <b>Gole Number System</b> is a base-100 numeral system from eSetu Solutions Pvt. Ltd. Each Gole symbol stands
+          for one pair of decimal digits (00–99), so a number with <i>n</i> digits is written with ⌈<i>n</i>/2⌉ symbols. It
+          changes how numbers are written, not their values. This app is a demo of all {PAGES.length} use cases, from
+          converters and clocks to invoices, dashboards and shipping labels. Each page shows real-world numbers in Gole; turn
+          on <b>Show decimal digits</b> to compare them with ordinary digits.
+        </p>
+        <p className={s.byline}>
+          Developed by <a href="https://www.esetu.in">eSetu</a> · <a href="https://www.esetu.in">www.esetu.in</a>
+        </p>
+      </section>
       <section className={`${s.hero} card`}>
         <div className="small muted">{HERO} — {HERO.length} digits</div>
         <div className="huge"><Gole value={HERO} /></div>

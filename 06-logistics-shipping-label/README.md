@@ -1,6 +1,6 @@
 # 06 · Logistics: shipping labels, tracking and movement records
 
-Logistics is eSetu's flagship Gole use case (see *Experience in Gole → Logistics* on esetu.in). Labels, manifests and scanners are full of long numbers: tracking/AWB numbers, PIN codes, container IDs, bag numbers, weights, timestamps.
+Logistics is eSetu's flagship Gole use case (see *Experience in Gole → Logistics* on www.esetu.in). Labels, manifests and scanners are full of long numbers: tracking/AWB numbers, PIN codes, container IDs, bag numbers, weights, timestamps.
 
 ## The problem
 

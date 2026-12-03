@@ -3,7 +3,6 @@
 import { useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import GoleValue from "@/components/GoleValue";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { type GoleOptions } from "@gole-number-system/gole-core";
 import { savings } from "@/lib/demo";
@@ -23,7 +22,7 @@ export default function Demo() {
   for (const l of lines) { const x = savings(l, o); d += x.digits; sy += x.symbols; }
 
   return (
-    <DemoShell title="21 · AI agents, chatbots and MCP" readme={repoFile("21-ai-agents-and-mcp-server/README.md")}
+    <DemoShell title="21 · AI agents, chatbots and MCP"
       subtitle="Post-process AI-generated text so every number is shown in Gole, and give agents Gole tools over MCP.">
       <section className="card">
         <h2>AI answer (paste any model output)</h2>

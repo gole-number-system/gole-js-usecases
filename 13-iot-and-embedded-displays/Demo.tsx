@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import { savingsText } from "@/lib/demo";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { goleCount } from "@gole-number-system/gole-core";
 import { Gole } from "@gole-number-system/react-gole";
@@ -53,7 +52,7 @@ export default function Demo() {
   }
 
   return (
-    <DemoShell title="13 · IoT and embedded displays" readme={repoFile("13-iot-and-embedded-displays/README.md")}
+    <DemoShell title="13 · IoT and embedded displays"
       subtitle="Small OLED/LCD screens, smart meters and sensor payloads. Simulated devices updating every 2 s.">
       <section className={s.devices}>
         <div className="card"><h2>Weather node (128×64 OLED)</h2>

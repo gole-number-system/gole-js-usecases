@@ -8,7 +8,7 @@ import s from "./page.module.css";
 import { goleLabel } from "@gole-number-system/gole-core";
 import { Gole } from "@gole-number-system/react-gole";
 
-/** Overview cards. Touch screens have no hover: first tap flips a card, second tap opens it. */
+/** Overview cards. Touch screens have no hover: first tap slides a card open, second tap opens it. */
 export default function Cards() {
   const [touch, setTouch] = useState(false);
   const [open, setOpen] = useState<string | null>(null);
@@ -20,7 +20,7 @@ export default function Cards() {
         <Link key={p.slug} href={`/${p.slug}/`} className={open === p.slug ? `${s.card} ${s.open}` : s.card}
           style={{ "--i": i } as React.CSSProperties} aria-label={`${p.n} ${p.title}`}
           onClick={(e) => { if (touch && open !== p.slug) { e.preventDefault(); setOpen(p.slug); } }}>
-          <div className={s.flip}>
+          <div className={s.slide}>
             <div className={`${s.face} ${s.front}`}>
               <span className={s.num}>{p.n}</span>
               <div className={s.ico}>

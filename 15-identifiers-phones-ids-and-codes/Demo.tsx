@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import DemoShell from "@/components/DemoShell";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { goleLabel } from "@gole-number-system/gole-core";
 import { Gole } from "@gole-number-system/react-gole";
@@ -30,7 +29,7 @@ export default function Demo() {
   const luhnDigits = luhn.replace(/\D/g, "");
 
   return (
-    <DemoShell title="15 · Identifiers: phone numbers, IDs, tickets, IPs, versions" readme={repoFile("15-identifiers-phones-ids-and-codes/README.md")}
+    <DemoShell title="15 · Identifiers: phone numbers, IDs, tickets, IPs, versions"
       subtitle="Long codes people read aloud, copy or compare. Sample values are fictitious.">
       <section className="card">
         <table className={s.ids}>

@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import DemoShell from "@/components/DemoShell";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { Gole } from "@gole-number-system/react-gole";
 
@@ -30,7 +29,7 @@ export default function Demo() {
   }, []);
 
   return (
-    <DemoShell title="26 · Transport: departure boards and tickets" readme={repoFile("26-transport-departure-board/README.md")}
+    <DemoShell title="26 · Transport: departure boards and tickets"
       subtitle="Railway and airport boards with train/flight numbers, times, platforms, PNR and seats. Simulated timetable.">
       <section className={s.dep}>
         <div style={{ display: "flex", justifyContent: "space-between", color: "#fff" }}>

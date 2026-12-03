@@ -3,7 +3,6 @@
 import { useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import { savingsText } from "@/lib/demo";
-import { repoFile } from "@/lib/pages";
 import { GOLE_PUA_BASE, GOLE_PUA_END, fromGole, goleLabel, golePairs, goleSegments, parseDecimal, toGole, toGolePUA } from "@gole-number-system/gole-core";
 import { Gole, GoleSymbol } from "@gole-number-system/react-gole";
 
@@ -33,7 +32,7 @@ export default function Demo() {
   const pairs = golePairs(v);
 
   return (
-    <DemoShell title="01 · Decimal → Gole converter" readme={repoFile("01-decimal-to-gole-converter/README.md")}
+    <DemoShell title="01 · Decimal → Gole converter"
       subtitle="Type any number. See the digit pairs, the Gole symbols and the saving.">
       <section className="card">
         <label htmlFor="n" className="small muted">Decimal number (any length, fractions, signs and mixed text work)</label><br />

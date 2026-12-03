@@ -1,19 +1,16 @@
 "use client";
 
-import Link from "next/link";
 import { useFrame } from "./AppFrame";
 
 type Props = {
   /** e.g. "05 · Gole Calculator" */
   title: string;
   subtitle?: string;
-  /** Link to this example's README (GitHub). Omit on the overview. */
-  readme?: string;
   children: React.ReactNode;
 };
 
 /** Standard page chrome: header with the "Show decimal digits" switch, <main>, attribution footer. */
-export default function DemoShell({ title, subtitle, readme, children }: Props) {
+export default function DemoShell({ title, subtitle, children }: Props) {
   const { showDecimal, setShowDecimal, toggleMenu } = useFrame();
   return (
     <>
@@ -23,17 +20,17 @@ export default function DemoShell({ title, subtitle, readme, children }: Props) 
           <h1>{title}</h1>
           {subtitle ? <p>{subtitle}</p> : null}
         </div>
-        <div style={{ display: "flex", gap: 16, alignItems: "center", flexWrap: "wrap" }}>
-          <label className="toggle">
-            <input type="checkbox" checked={showDecimal} onChange={(e) => setShowDecimal(e.target.checked)} /> Show decimal digits
+        <div>
+          <label className="switch">
+            <input type="checkbox" role="switch" checked={showDecimal} onChange={(e) => setShowDecimal(e.target.checked)} />
+            <span className="switch-track" aria-hidden="true"><span className="switch-thumb" /></span>
+            Show decimal digits
           </label>
-          <Link href="/">All examples</Link>
-          {readme ? <a href={readme}>README</a> : null}
         </div>
       </header>
       <main>{children}</main>
       <footer className="demo">
-        Gole Number System&trade; by eSetu Solutions Pvt. Ltd. &ndash; <a href="https://esetu.in">https://esetu.in</a>.
+        Gole Number System&trade; by eSetu Solutions Pvt. Ltd. &ndash; <a href="https://www.esetu.in">https://www.esetu.in</a>.
         GoleStandard font used under the{" "}
         <a href="https://www.esetu.in/gole-number-system/licence">Gole Number System Community Licence v1.0</a>. Example code: MIT.
       </footer>

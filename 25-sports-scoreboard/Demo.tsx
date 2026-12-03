@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import DemoShell from "@/components/DemoShell";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { Gole, GoleText } from "@gole-number-system/react-gole";
 
@@ -43,7 +42,7 @@ export default function Demo() {
   const rr = st.runs / (st.balls / 6), need = st.target - st.runs, left = 300 - st.balls;
 
   return (
-    <DemoShell title="25 · Sports scoreboards" readme={repoFile("25-sports-scoreboard/README.md")}
+    <DemoShell title="25 · Sports scoreboards"
       subtitle="Cricket and football scoreboards. Runs, overs, run-rates and match clocks in Gole. Simulated play.">
       <section className={s.board}>
         <div className={s.row}>

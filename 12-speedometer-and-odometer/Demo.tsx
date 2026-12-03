@@ -2,7 +2,6 @@
 
 import { Fragment, useEffect, useRef, useState } from "react";
 import DemoShell from "@/components/DemoShell";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { golePairs, goleSegments, type GoleValue } from "@gole-number-system/gole-core";
 import { Gole } from "@gole-number-system/react-gole";
@@ -99,7 +98,7 @@ export default function Demo() {
   const [whole, tenth] = odo.toFixed(1).padStart(8, "0").split("."); // 6 digits + tenth
 
   return (
-    <DemoShell title="12 · Speedometer, odometer and vehicle dashboard" readme={repoFile("12-speedometer-and-odometer/README.md")}
+    <DemoShell title="12 · Speedometer, odometer and vehicle dashboard"
       subtitle="Gauges whose scale, needle readout and counters use Gole. Use the slider or ↑/↓ keys to drive.">
       <section className={s.dash}>
         <div className={s.panel}><Gauge max={200} step={20} unit="km/h" value={speed} text={String(Math.round(speed))} /></div>

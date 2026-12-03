@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState } from "react";
 import DemoShell from "@/components/DemoShell";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { Gole } from "@gole-number-system/react-gole";
 
@@ -62,7 +61,7 @@ export default function Demo() {
   const map = Math.round((v.sys + 2 * v.dia) / 3);
 
   return (
-    <DemoShell title="24 · Healthcare: bedside vitals monitor" readme={repoFile("24-healthcare-vitals-monitor/README.md")}
+    <DemoShell title="24 · Healthcare: bedside vitals monitor"
       subtitle="Simulated patient. Every vital sign is 1–2 Gole symbols, so readings can be larger at a glance. Not a medical device.">
       <section className={s.mon}>
         <div>

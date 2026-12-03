@@ -3,7 +3,6 @@
 import { useEffect, useRef, useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import { savingsText } from "@/lib/demo";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { Gole } from "@gole-number-system/react-gole";
 
@@ -38,7 +37,7 @@ export default function Demo() {
   }, []);
 
   return (
-    <DemoShell title="06 · Logistics: shipping labels and tracking" readme={repoFile("06-logistics-shipping-label/README.md")}
+    <DemoShell title="06 · Logistics: shipping labels and tracking"
       subtitle="A 19-digit tracking number becomes 10 symbols, so it prints larger on the same label.">
       <section className="grid">
         <div className="card">

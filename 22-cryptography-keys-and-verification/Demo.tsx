@@ -2,7 +2,6 @@
 
 import { Fragment, useEffect, useState } from "react";
 import DemoShell from "@/components/DemoShell";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { goleCount } from "@gole-number-system/gole-core";
 import { Gole } from "@gole-number-system/react-gole";
@@ -55,7 +54,7 @@ export default function Demo() {
   const g = Math.floor(diff / 10);
 
   return (
-    <DemoShell title="22 · Cryptographic keys and human verification" readme={repoFile("22-cryptography-keys-and-verification/README.md")}
+    <DemoShell title="22 · Cryptographic keys and human verification"
       subtitle="Showing big numbers (keys, hashes, safety numbers) in fewer symbols for people to compare. Gole is a notation, not encryption.">
       <section className="card">
         <h2>Safety number / key fingerprint comparison</h2>

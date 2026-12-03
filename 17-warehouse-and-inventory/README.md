@@ -1,6 +1,6 @@
 # 17 · Warehouse and inventory
 
-Supply chain management and **warehouse databases** are explicit Gole application areas on esetu.in: tracking, labelling, movement records and dense structured records.
+Supply chain management and **warehouse databases** are explicit Gole application areas on www.esetu.in: tracking, labelling, movement records and dense structured records.
 
 ## Where the numbers are
 

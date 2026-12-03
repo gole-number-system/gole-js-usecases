@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import GoleValue from "@/components/GoleValue";
 
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { type GoleOptions } from "@gole-number-system/gole-core";
 import { Gole } from "@gole-number-system/react-gole";
@@ -50,7 +49,7 @@ export default function Demo() {
     });
 
   return (
-    <DemoShell title="03 · Dates and calendars" readme={repoFile("03-dates-and-calendars/README.md")}
+    <DemoShell title="03 · Dates and calendars"
       subtitle="Day, month, century and year are each a single Gole symbol.">
       <section className="grid">
         <div className="card"><h2>Today (DD/MM/YYYY)</h2><div className="huge">{dmy ? <Gole value={dmy} /> : null}</div><p className="small saving">{dmy ? savingsText(dmy) : null}</p></div>

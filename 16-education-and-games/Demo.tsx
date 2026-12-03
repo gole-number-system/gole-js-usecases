@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState } from "react";
 import DemoShell from "@/components/DemoShell";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { Gole, GoleSymbol } from "@gole-number-system/react-gole";
 
@@ -151,7 +150,7 @@ export default function Demo() {
   const paneClass = (p: Pane, extra = "") => `card ${s.pane}${pane === p ? ` ${s.on}` : ""}${extra ? ` ${extra}` : ""}`;
 
   return (
-    <DemoShell title="16 · Education and games" readme={repoFile("16-education-and-games/README.md")}
+    <DemoShell title="16 · Education and games"
       subtitle="Learn the 100 symbols by playing: Gole 2048, Smriti memory match and a symbol quiz.">
       <section className="card">
         <div className={s.tabs} style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>

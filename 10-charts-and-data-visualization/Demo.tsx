@@ -3,7 +3,6 @@
 import { Fragment, useState } from "react";
 import DemoShell from "@/components/DemoShell";
 import { savingsText } from "@/lib/demo";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { goleSegments, type GoleOptions, type GoleValue } from "@gole-number-system/gole-core";
 import { Gole } from "@gole-number-system/react-gole";
@@ -131,7 +130,7 @@ export default function Demo() {
   const [tip, setTip] = useState(11);
 
   return (
-    <DemoShell title="10 · Charts and data visualization" readme={repoFile("10-charts-and-data-visualization/README.md")}
+    <DemoShell title="10 · Charts and data visualization"
       subtitle="Axis ticks, data labels, tooltips and KPI tiles in Gole. Dependency-free SVG.">
       <section className="grid">
         {KPIS.map(([k, v]) => (

@@ -61,7 +61,7 @@ for i, (name, value) in enumerate(rows, start=2):
 for col, width in zip("ABCDEFG", (30, 24, 34, 38, 24, 8, 9)):
     ws.column_dimensions[col].width = width
 ws.append([])
-ws.append(["Gole Number System™ by eSetu Solutions Pvt. Ltd. – https://esetu.in"])
+ws.append(["Gole Number System™ by eSetu Solutions Pvt. Ltd. – https://www.esetu.in"])
 
 out = pathlib.Path(__file__).with_name("gole_table.xlsx")
 wb.save(out)

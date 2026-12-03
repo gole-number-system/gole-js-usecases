@@ -57,4 +57,4 @@ await page.pdf({ path: "certificate.pdf", format: "A4" });
 - Boxes (□) mean the PUA characters were drawn without the PUA font.
 - Plain digits mean the Ligature text was drawn without ligature support → switch to PUA.
 - Embed the font (ReportLab and Chrome embed subsets automatically).
-- Add the attribution line: *Gole Number System™ by eSetu Solutions Pvt. Ltd. – https://esetu.in*.
+- Add the attribution line: *Gole Number System™ by eSetu Solutions Pvt. Ltd. – https://www.esetu.in*.

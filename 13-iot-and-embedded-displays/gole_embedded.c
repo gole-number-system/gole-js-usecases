@@ -9,7 +9,7 @@
  *   python3 gen_glyph_header.py --size 16
  *   cc -std=c99 -Wall -O2 -o gole_embedded gole_embedded.c && ./gole_embedded
  *
- * Gole Number System(TM) by eSetu Solutions Pvt. Ltd. - https://esetu.in
+ * Gole Number System(TM) by eSetu Solutions Pvt. Ltd. - https://www.esetu.in
  */
 #include <stdint.h>
 #include <stdio.h>

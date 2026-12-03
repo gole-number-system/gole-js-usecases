@@ -3,7 +3,6 @@
 import { useMemo, useState } from "react";
 import DemoShell from "@/components/DemoShell";
 
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { Gole } from "@gole-number-system/react-gole";
 import { savings, savingsText } from "@/lib/demo";
@@ -35,7 +34,7 @@ export default function Demo() {
   const str = v.toString();
 
   return (
-    <DemoShell title="14 · Scientific and astronomical numbers" readme={repoFile("14-scientific-and-astronomical-numbers/README.md")}
+    <DemoShell title="14 · Scientific and astronomical numbers"
       subtitle="Physical constants, astronomical distances and huge exact integers: the bigger the number, the bigger the absolute saving.">
       <section className="card">
         <h2>Constants and distances (exact integers)</h2>

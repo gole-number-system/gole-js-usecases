@@ -82,7 +82,7 @@ The **GoleStandard** font comes in two builds:
 ```
 app/
   layout.tsx       Root layout: font import, sidebar, "Show decimal digits" switch
-  page.tsx         Overview with the flip cards
+  page.tsx         Overview with the slide-up cards
   [slug]/          One static route per example (/01-decimal-to-gole-converter/ …)
 components/
   DemoShell.tsx    Page header, switch and attribution footer
@@ -127,4 +127,4 @@ This site already uses eSetu's official packages. For your own apps:
 - **Example code** in this repository (TypeScript, JS, CSS, Python, C) is under the [MIT licence](LICENSE).
 - The **GoleStandard font**, the Gole symbol artwork (including the glyph bitmaps in `13-iot-and-embedded-displays/gole_glyphs_16.h` and the sample images and PDFs), the Gole Number System itself and the related patent rights are licensed by eSetu Solutions Pvt Ltd under the [Gole Number System Community Licence v1.0](https://www.esetu.in/gole-number-system/licence). It is free to use with attribution, and conditions apply. For a commercial licence, contact [legal@esetu.in](mailto:legal@esetu.in).
 
-When you show Gole numbers, credit them as: **Gole Number System™ by eSetu Solutions Pvt. Ltd. – https://esetu.in**
+When you show Gole numbers, credit them as: **Gole Number System™ by eSetu Solutions Pvt. Ltd. – https://www.esetu.in**

@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState } from "react";
 import DemoShell from "@/components/DemoShell";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import "@/components/gole-pua.css";
 import { goleLabel, goleSegments } from "@gole-number-system/gole-core";
@@ -50,7 +49,7 @@ export default function Demo() {
   };
 
   return (
-    <DemoShell title="18 · Print, PDF, canvas and images" readme={repoFile("18-print-pdf-and-images/README.md")}
+    <DemoShell title="18 · Print, PDF, canvas and images"
       subtitle="Which font build to use where, with working examples for canvas (PUA), browser printing (Ligature), PDF and PNG (Python).">
       <section className={`card ${s.noprint}`}>
         <h2>Which build for which output?</h2>
@@ -80,7 +79,7 @@ export default function Demo() {
           <div style={{ fontSize: 28, fontWeight: 700 }}>Certificate of shipment</div>
           <p>Consignment <Gole value="1863486135148634156" style={{ fontSize: 26 }} /> was dispatched on <Gole value="30/11/2026" style={{ fontSize: 22 }} /> at <Gole value="14:07" style={{ fontSize: 22 }} />.</p>
           <p>Declared value ₹<Gole value="125000.00" style={{ fontSize: 26 }} /> · Weight <Gole value="12.5" style={{ fontSize: 22 }} /> kg · Packages <Gole value="3" style={{ fontSize: 22 }} /></p>
-          <p className="small muted">Gole Number System™ by eSetu Solutions Pvt. Ltd. – https://esetu.in</p>
+          <p className="small muted">Gole Number System™ by eSetu Solutions Pvt. Ltd. – https://www.esetu.in</p>
         </div>
       </section>
     </DemoShell>

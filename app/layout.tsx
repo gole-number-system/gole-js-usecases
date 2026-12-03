@@ -6,7 +6,7 @@ import "@esetu-solutions/gole-number-system-fonts/ligature.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: { default: "Gole Number System — use-case examples", template: "%s · Gole Number System examples" },
+  title: { default: "Overview", template: "%s · Gole Number System examples" },
   description: "Runnable demos of the Gole Number System, a base-100 numeral system by eSetu Solutions Pvt. Ltd.",
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1 };

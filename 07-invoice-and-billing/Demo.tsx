@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import DemoShell from "@/components/DemoShell";
-import { repoFile } from "@/lib/pages";
 import s from "./Demo.module.css";
 import { Gole, GoleText } from "@gole-number-system/react-gole";
 import { savings } from "@/lib/demo";
@@ -65,7 +64,7 @@ export default function Demo() {
   const sv = `Money columns: ${digits} decimal digits → ${symbols} Gole symbols (${Math.round((1 - symbols / digits) * 100)}% fewer).`;
 
   return (
-    <DemoShell title="07 · Invoices and shopping bills" readme={repoFile("07-invoice-and-billing/README.md")}
+    <DemoShell title="07 · Invoices and shopping bills"
       subtitle="Prices, quantities, GSTIN-style IDs and totals in Gole; currency symbols stay in the page font.">
       <section className="card">
         <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 12 }}>
